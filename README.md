@@ -1,16 +1,13 @@
-## Hi there 👋
+# Felps
+**Desenvolvimento web para pequenos negócios**
 
-<!--
-**TP-web17/TP-web17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Crio landing pages e sites de apresentação com foco no essencial: explicar o que a empresa faz, mostrar o trabalho e facilitar o contato. Gosto de interfaces limpas, com atenção à tipografia e à experiência no celular.
 
-Here are some ideas to get you started:
+## Projetos selecionados
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Projeto | O que você vai ver |
+| :--- | :--- |
+| [Landing page conceitual](https://github.com/TP-web17/Codara) | Um estudo de identidade visual e página de apresentação, feito em HTML e CSS. |
+| [Seja um Raul](https://www.roblox.com/games/121326098413476/Seja-um-Raul) | Jogo publicado no Roblox. Um projeto paralelo de design de interface e desenvolvimento de mecânicas de jogo. |
+
+**Ferramentas:** HTML, CSS, JavaScript e Git.
